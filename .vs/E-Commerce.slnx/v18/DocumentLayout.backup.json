@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\visual studio labs ITI\\ASP.NET Core\\E-Commerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02F0C72E-C9D8-BEEB-44C0-3D6F4CA0CBA8}|E-Commerce.BLL\\E-Commerce.BLL.csproj|e:\\visual studio labs iti\\asp.net core\\e-commerce\\e-commerce.bll\\managers\\order\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F0C72E-C9D8-BEEB-44C0-3D6F4CA0CBA8}|E-Commerce.BLL\\E-Commerce.BLL.csproj|solutionrelative:e-commerce.bll\\managers\\order\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7844962E-A1AA-F3DF-4BFB-98DC6F7D1D5B}|E-Commerce.API\\E-Commerce.API.csproj|e:\\visual studio labs iti\\asp.net core\\e-commerce\\e-commerce.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7844962E-A1AA-F3DF-4BFB-98DC6F7D1D5B}|E-Commerce.API\\E-Commerce.API.csproj|solutionrelative:e-commerce.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderManager.cs",
+              "DocumentMoniker": "E:\\visual studio labs ITI\\ASP.NET Core\\E-Commerce\\E-Commerce.BLL\\Managers\\Order\\OrderManager.cs",
+              "RelativeDocumentMoniker": "E-Commerce.BLL\\Managers\\Order\\OrderManager.cs",
+              "ToolTip": "E:\\visual studio labs ITI\\ASP.NET Core\\E-Commerce\\E-Commerce.BLL\\Managers\\Order\\OrderManager.cs",
+              "RelativeToolTip": "E-Commerce.BLL\\Managers\\Order\\OrderManager.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T20:23:08.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "E:\\visual studio labs ITI\\ASP.NET Core\\E-Commerce\\E-Commerce.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "E-Commerce.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "E:\\visual studio labs ITI\\ASP.NET Core\\E-Commerce\\E-Commerce.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "E-Commerce.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T20:18:14.718Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

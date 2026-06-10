@@ -1,0 +1,17 @@
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\bin\Debug\net10.0\E-Commerce.BLL.deps.json
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\bin\Debug\net10.0\E-Commerce.BLL.dll
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\bin\Debug\net10.0\E-Commerce.BLL.pdb
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\bin\Debug\net10.0\E-Commerce.Common.dll
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\bin\Debug\net10.0\E-Commerce.DAL.dll
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\bin\Debug\net10.0\E-Commerce.DAL.pdb
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\bin\Debug\net10.0\E-Commerce.Common.pdb
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commerce.BLL.csproj.AssemblyReference.cache
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commerce.BLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commerce.BLL.AssemblyInfoInputs.cache
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commerce.BLL.AssemblyInfo.cs
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commerce.BLL.csproj.CoreCompileInputs.cache
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commer.FD05C252.Up2Date
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commerce.BLL.dll
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\refint\E-Commerce.BLL.dll
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\E-Commerce.BLL.pdb
+E:\visual studio labs ITI\ASP.NET Core\E-Commerce\E-Commerce.BLL\obj\Debug\net10.0\ref\E-Commerce.BLL.dll
